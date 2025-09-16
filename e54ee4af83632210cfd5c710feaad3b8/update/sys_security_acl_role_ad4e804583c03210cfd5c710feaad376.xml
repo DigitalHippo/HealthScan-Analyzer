@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>the.dude</sys_created_by>
+        <sys_created_on>2025-09-15 20:37:25</sys_created_on>
+        <sys_id>ad4e804583c03210cfd5c710feaad376</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_72445_healthsc_0_findings.x_72445_healthsc_0.admin</sys_name>
+        <sys_package display_value="HealthScan Analyzer" source="x_72445_healthsc_0">e54ee4af83632210cfd5c710feaad3b8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HealthScan Analyzer">e54ee4af83632210cfd5c710feaad3b8</sys_scope>
+        <sys_security_acl display_value="x_72445_healthsc_0_findings">214e804583c03210cfd5c710feaad365</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_ad4e804583c03210cfd5c710feaad376</sys_update_name>
+        <sys_updated_by>the.dude</sys_updated_by>
+        <sys_updated_on>2025-09-15 20:37:25</sys_updated_on>
+        <sys_user_role display_value="x_72445_healthsc_0.admin" name="x_72445_healthsc_0.admin">354e28af83632210cfd5c710feaad308</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

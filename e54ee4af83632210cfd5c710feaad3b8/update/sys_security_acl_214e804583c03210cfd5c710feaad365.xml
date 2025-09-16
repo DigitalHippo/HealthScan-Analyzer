@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>false</advanced>
+        <applies_to/>
+        <condition/>
+        <decision_type>allow</decision_type>
+        <description/>
+        <local_or_existing>Local</local_or_existing>
+        <name>x_72445_healthsc_0_findings</name>
+        <operation display_value="create">create</operation>
+        <script/>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>the.dude</sys_created_by>
+        <sys_created_on>2025-09-15 20:37:25</sys_created_on>
+        <sys_id>214e804583c03210cfd5c710feaad365</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_72445_healthsc_0_findings</sys_name>
+        <sys_package display_value="HealthScan Analyzer" source="x_72445_healthsc_0">e54ee4af83632210cfd5c710feaad3b8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HealthScan Analyzer">e54ee4af83632210cfd5c710feaad3b8</sys_scope>
+        <sys_update_name>sys_security_acl_214e804583c03210cfd5c710feaad365</sys_update_name>
+        <sys_updated_by>the.dude</sys_updated_by>
+        <sys_updated_on>2025-09-15 20:37:25</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+</record_update>

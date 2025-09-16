@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element audit="true" db_object_id="d04e404583c03210cfd5c710feaad347" extends="task" label="Findings" max_length="40" name="x_72445_healthsc_0_findings" type="collection">
+        <element label="Product table" max_length="40" name="product_table" type="string"/>
+        <element label="Recommendation" max_length="512" name="recommendation" type="string"/>
+        <element label="Source value" max_length="40" name="source_value" type="string"/>
+        <element label="Source updated by" max_length="75" name="source_updated_by" type="string"/>
+        <element label="Product" max_length="75" name="product" type="string"/>
+        <element label="Source ID" max_length="75" name="source_id" type="string"/>
+        <element label="Update Set" max_length="75" name="update_set" type="string"/>
+        <element label="New" max_length="40" name="new" type="boolean"/>
+        <element label="Source display" max_length="512" name="source_display" type="string"/>
+        <element label="Source created by" max_length="75" name="source_created_by" type="string"/>
+        <element label="Source table pretty" max_length="75" name="source_table_pretty" type="string"/>
+        <element label="Source update on" max_length="40" name="source_update_on" type="glide_date_time"/>
+        <element label="Source table" max_length="40" name="source_table" type="string"/>
+        <element choice="3" label="Rating" max_length="40" name="rating" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Act" sequence="0" value="act"/>
+                <element inactive_on_update="false" label="Discuss" sequence="2" value="discuss"/>
+                <element inactive_on_update="false" label="Recommend" sequence="1" value="recommend"/>
+            </choice>
+        </element>
+        <element label="Source created on" max_length="40" name="source_created_on" type="glide_date_time"/>
+        <element label="Baseline file" max_length="40" name="baseline_file" type="boolean"/>
+        <element label="Baseline version" max_length="40" name="baseline_version" type="boolean"/>
+        <element label="Source link" max_length="1024" name="source_link" type="url"/>
+        <element label="Best practice link" max_length="1024" name="best_practice_link" type="url"/>
+        <element label="Instance" max_length="40" name="instance" type="string"/>
+        <element label="Category" max_length="40" name="category" type="string"/>
+    </element>
+</database>

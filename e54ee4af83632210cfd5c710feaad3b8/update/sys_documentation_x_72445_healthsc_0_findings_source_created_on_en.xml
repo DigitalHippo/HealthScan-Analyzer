@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="source_created_on" label="Source created on" language="en" table="x_72445_healthsc_0_findings">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>source_created_on</element>
+            <help/>
+            <hint/>
+            <label>Source created on</label>
+            <language>en</language>
+            <name>x_72445_healthsc_0_findings</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>the.dude</sys_created_by>
+            <sys_created_on>2025-09-15 20:55:25</sys_created_on>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_name>Source created on</sys_name>
+            <sys_package display_value="HealthScan Analyzer" source="x_72445_healthsc_0">e54ee4af83632210cfd5c710feaad3b8</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="HealthScan Analyzer">e54ee4af83632210cfd5c710feaad3b8</sys_scope>
+            <sys_update_name>sys_documentation_x_72445_healthsc_0_findings_source_created_on_en</sys_update_name>
+            <sys_updated_by>the.dude</sys_updated_by>
+            <sys_updated_on>2025-09-15 20:55:29</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>
